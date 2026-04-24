@@ -1,0 +1,11 @@
+name: Trigger on Merge to Main 
+on:
+  push:
+      branches:
+        - main   
+jobs:
+  job-name:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge to main
+        run: echo "Changes merged to main"
