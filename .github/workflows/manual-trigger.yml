@@ -1,0 +1,13 @@
+name: Manual Trigger
+on:
+  workflow_dispatch:
+    inputs:
+      name: 
+        description:  'Enter Your name'
+        required: true     
+jobs:
+  job-name:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Say Hello"
+        run: echo "Hello, ${{ inputs.name }}!"
